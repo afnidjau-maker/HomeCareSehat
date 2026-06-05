@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fff0f5;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff9eb5, #ffc3d1);
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: white;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ff6f91;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero img {
+    width: 200px;
+    animation: float 3s infinite;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* TESTIMONI */
+.testimoni {
+    text-align: center;
+    padding: 40px;
+}
+
+.testi-box {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 40px;
+}
+
+.contact input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* TAMBAHAN KONTAK */
+.kontak-info {
+    margin-top: 20px;
+}
+
+.kontak-info h3 {
+    color: #ff6f91;
+    margin-bottom: 10px;
+}
+
+.kontak-info a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.kontak-info a:hover {
+    color: #ff3f6c;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff6f91;
+    color: white;
+    border-radius: 20px;
+}
+
+button:hover {
+    background: #ff3f6c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ff9eb5;
+    color: white;
+}
+
+/* ANIMASI FLOAT */
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+
+/* ANIMASI SCROLL */
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 1s;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
